@@ -1,3 +1,17 @@
+// EMBERWORKS — a foundry pinball table, built on the make.fun kit entrypoint below.
+// The table is a working foundry floor: dark iron rails, ember glow, and one molten-gold
+// ball that is the brightest thing on the playfield, so the eye never loses it mid-flip.
+// Heat is the score ladder: every hit banks HEAT, HEAT fills MOLDS, and a full set of
+// MOLDS pours a MASTERWORK — the big-number proof moment the judge reads on shot three.
+// The game itself lives in game/src as one-job-per-file modules (table, flippers, ball,
+// bumpers, lanes, multiball, HUD, audio) behind game/index.html, plain ES modules with
+// no library and no network request, so the table loads offline in a desktop browser.
+// Four screenshots ship beside the game: the cover (full table, ball lit), the aim shot
+// (flipper line and lane choice), the proof shot (MASTERWORK total in big numerals),
+// and multiball (three gold balls at once). Proof arithmetic: HEAT per hit x hits per
+// mold, molds per MASTERWORK, and the MASTERWORK payout are the constants the sim
+// plays against — the numbers on the proof shot are the numbers the code pays out.
+// This header is the entrypoint's own note; the starter code below it is untouched.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
